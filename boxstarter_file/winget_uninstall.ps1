@@ -84,6 +84,15 @@ winget uninstall MSIX\Microsoft.StartExperiencesApp_1.1.200.0_x64__8wekyb3d8bbwe
 # teams，可选
 winget uninstall --id "Microsoft.Teams"
 
+# PC助手
+winget uninstall --id MSIX\Microsoft.MicrosoftPCManager_3.23.2.0_x64__8wekyb3d8bbwe
+winget uninstall --name "电脑管家"
+winget uninstall --name "PC Manager"
+
+#邮件和日历
+winget uninstall --name "Mail and Calendar"
+winget uninstall --name "邮件和日历"
+
 # WIN10ONEDRIVE有问题,运行一次
 #winget uninstall --id "Microsoft.OneDrive"
 # edge必须手动查看版本再删除
@@ -100,8 +109,10 @@ winget uninstall --name "Xbox Game Speech Window"
 winget uninstall --name "Xbox 主机小帮手"
 winget uninstall --name "混合现实门户"
 winget uninstall --name "电影和电视"
-winget uninstall --name "电脑管家"
+
+
 winget uninstall --name "画图 3D"
+
 
 # 其他
 winget uninstall  Microsoft.WindowsAppRuntime.1.7 --all-versions
@@ -131,6 +142,12 @@ Get-AppxPackage | Where-Object { $_.Dependencies -like "*WindowsAppRuntime.1.4*"
 # WindowsAppRuntime1.6和1.4，以及xbox， 可能需要用revo来卸载
 winget uninstall MSIX\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x86__8wekyb3d8bbwe
 winget uninstall MSIX\Microsoft.WindowsAppRuntime.1.6_6000.519.329.0_x86__8wekyb3d8bbwe
-
-
+winget uninstall Microsoft.WindowsAppRuntime.1.7 --all-versions
+winget uninstall Microsoft.WindowsAppRuntime.1.5 --all-versions
 winget uninstall MSIX\Microsoft.GamingApp_2402.900.28.0_x64__8wekyb3d8bbwe
+winget uninstall --id MSIX\Microsoft.UI.Xaml.2.3_2.32002.13001.0_x86__8wekyb3d8bbwe
+winget uninstall --id Microsoft.VCLibs.14 --version 14.0.27810.0
+
+
+
+

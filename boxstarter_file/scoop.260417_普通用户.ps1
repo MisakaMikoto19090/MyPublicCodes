@@ -24,9 +24,23 @@ scoop install extras/vscode
 #scoop install main/vim
 #scoop install extras/emacs
 #scoop install extras/trae
+
+
+
+# 编码agent,workbuddy用国内版本,手动安装,免费额度多
+scoop install extras/cc-switch
+scoop install versions/deepseek-harness-pre
+scoop install extras/t3code
+
+scoop install extras/cockpit-tools
 scoop install main/opencode
 scoop install main/codex
-scoop install extras/cc-switch
+scoop install main/claude-code
+scoop install main/pi-coding-agent
+scoop install main/grok-cli
+scoop install extras/grok-bot
+scoop install main/antigravity-cli
+scoop install extras/antigravity
 
 ## 优先软件
 scoop install extras/revouninstaller
@@ -251,13 +265,13 @@ scoop install main/python
 scoop install java/temurin11-jdk
 #scoop install main/go
 
-# PNPM无法使用自定义的配置文件
-scoop install main/bun
+# 推荐pnpm
+#scoop install main/bun
 #scoop install main/nvm
 #scoop install main/deno
 #scoop install main/yarn
 scoop install main/nodejs-lts
-#scoop install main/pnpm
+scoop install main/pnpm
 ##只用bun就行
 #scoop install main/ruby
 #scoop install main/scala

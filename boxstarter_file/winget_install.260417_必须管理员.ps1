@@ -8,10 +8,15 @@ winget.exe install --id "Microsoft.DotNet.DesktopRuntime.10" --exact --source wi
 ##时间管理
 winget.exe install --id "ClickUp.ClickUp" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809 # 看板
 
-winget.exe install --id "everauto.zTasker" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+#winget.exe install --id "everauto.zTasker" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
 
 winget.exe install --id "LiErHeXun.Quicker" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
 # winget.exe install --id "Yuanli.uTools" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809 # alt 空格
+
+
+winget install --id Microsoft.PowerShell --source winget --proxy http://127.0.0.1:10809
+winget install Microsoft.WindowsTerminal --proxy http://127.0.0.1:10809
+winget install Microsoft.WSL --proxy http://127.0.0.1:10809
 
 #插件
 #winget.exe install --id "9n2drhj970d9" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809

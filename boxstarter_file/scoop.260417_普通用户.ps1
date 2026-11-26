@@ -272,6 +272,7 @@ scoop install java/temurin11-jdk
 #scoop install main/yarn
 scoop install main/nodejs-lts
 scoop install main/pnpm
+scoop install main/uv
 ##只用bun就行
 #scoop install main/ruby
 #scoop install main/scala

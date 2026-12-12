@@ -14,9 +14,15 @@ winget.exe install --id "LiErHeXun.Quicker" --exact --source winget --accept-sou
 # winget.exe install --id "Yuanli.uTools" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809 # alt 空格
 
 
-winget install --id Microsoft.PowerShell --source winget --proxy http://127.0.0.1:10809
-winget install Microsoft.WindowsTerminal --proxy http://127.0.0.1:10809
-winget install Microsoft.WSL --proxy http://127.0.0.1:10809
+winget install --id "Microsoft.PowerShell" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+
+winget install --id "Microsoft.WindowsTerminal" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+
+winget install --id "Microsoft.WSL" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+
+winget install --id "9P7BP5VNWKX5" --exact --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+
+
 
 #插件
 #winget.exe install --id "9n2drhj970d9" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
@@ -46,7 +52,7 @@ winget.exe install --id "AhmedNefzaoui.MisterDownloadManager" --exact --source w
 #其他
 
 #winget.exe install --id "THS.THS" --location "D:\0LongTermData\0software" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
-#沙盒
+#沙盒,可以使用scoop的nonoportable
 winget.exe install --id "Sandboxie.Plus" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
 
 

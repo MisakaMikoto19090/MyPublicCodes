@@ -228,7 +228,7 @@ scoop install extras/lunacy
 scoop install extras/datagrip
 #scoop install extras/dataspell
 #scoop install extras/goland
-scoop install extras/idea
+#scoop install extras/idea
 scoop install extras/phpstorm
 scoop install extras/pycharm
 #scoop install extras/rider

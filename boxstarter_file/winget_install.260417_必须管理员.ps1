@@ -76,7 +76,7 @@ winget.exe install --id "9NBLGGH5R558" --exact --source msstore --accept-source-
 #FinceptTerminal, 客户端登陆有点问题
 
 # IDE
-winget.exe install --id "Microsoft.VisualStudio.Enterprise" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
+#winget.exe install --id "Microsoft.VisualStudio.Enterprise" --exact --source winget --accept-source-agreements --disable-interactivity --silent --accept-package-agreements --proxy http://127.0.0.1:10809
 ## VYGRN-WPR22-HG4X3-692BF-QGT2V
 
 # WIN的app

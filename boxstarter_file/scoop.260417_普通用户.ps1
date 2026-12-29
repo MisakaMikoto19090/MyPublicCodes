@@ -14,6 +14,7 @@ scoop install extras/coretemp
 
 ##时间规划
 scoop install extras/manictime
+scoop install extras/super-productivity
 ## 微软todo winget
 ## clickup winget
 
